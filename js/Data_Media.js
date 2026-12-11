@@ -975,7 +975,7 @@ var VideoData = {
 			'O Come O Come Emmanuel:',   /* ok */
 			'Es ist ein Ros entsprungen<br>VOCES8 Michael Praetorius<br>http://www.voces8.com/',  /* ok */
 			'Let All Mortal Men Keep Silent<br>Stacey Plays Hymn',
-			'Rodrick Dixon - Somewhere<br>(West Side Story)<br>Hallelujah Broadway MindTheGapFilms',
+			'Rodrick Dixon - Somewhere (West Side Story)<br>Hallelujah Broadway MindTheGapFilms',
 			'Climb Every Mountain<br>Alfreda Burke (Sound Of Music)<br>Hallelujah Broadway'
 		]
 	},
