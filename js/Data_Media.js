@@ -953,7 +953,7 @@ var VideoData = {
 			{'videoId':'7xtpJ4Q_Q-4','startSeconds':10},
 			{'videoId':'7RjAXOcTebI','startSeconds':4,'endSeconds':236},
 			{'videoId':'Qh1uoVEilto','startSeconds':892,'endSeconds':1108},
-			{'videoId':'ZAGBnCQrSvE','startSeconds':19,'endSeconds':296},
+			{'videoId':'ZAGBnCQrSvE','startSeconds':19,'endSeconds':284},
 			'6k--cLByXJk'
 		],
 
