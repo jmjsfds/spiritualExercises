@@ -953,7 +953,11 @@ var VideoData = {
 			{'videoId':'7xtpJ4Q_Q-4','startSeconds':10},
 			{'videoId':'7RjAXOcTebI','startSeconds':4,'endSeconds':236},
 			{'videoId':'Qh1uoVEilto','startSeconds':892,'endSeconds':1108},
-			'6k--cLByXJk'
+			'6k--cLByXJk',
+			'ajwzC0JbYnE',
+			'K1iiTB6EoLc',
+			'fBG_uNYVzRQ',
+			'zibWoP4RJ14'
 		],
 
 		names: [
@@ -974,7 +978,11 @@ var VideoData = {
 			'O Come O Come Emmanuel:',   /* ok */
 			'Es ist ein Ros entsprungen<br>VOCES8 Michael Praetorius<br>http://www.voces8.com/',  /* ok */
 			'Let All Mortal Men Keep Silent<br>Stacey Plays Hymn',
-			'Climb Every Mountain<br>Alfreda Burke (Sound Of Music)<br>Hallelujah Broadway'
+			'Climb Every Mountain<br>Alfreda Burke (Sound Of Music)<br>Hallelujah Broadway',
+			'Waiting in Silence<br>Carey Landry',
+			'Come, Emmanuel<br>Tony Alonso, Gabe Huck<br>Francis Belciña',
+			'A  Voice Cries Out<br>M. Joncas, Sunday 7pm Choir',
+			'Creator of the Stars of Night<br>St. John\'s Episcopal Church, Boulder, CO'
 		]
 	},
 
