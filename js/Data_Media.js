@@ -957,7 +957,8 @@ var VideoData = {
 			'ajwzC0JbYnE',
 			'K1iiTB6EoLc',
 			'fBG_uNYVzRQ',
-			'zibWoP4RJ14'
+			'zibWoP4RJ14',
+			{'videoId':'ZAGBnCQrSvE','startSeconds':20,'endSeconds':285}
 		],
 
 		names: [
@@ -982,7 +983,8 @@ var VideoData = {
 			'Waiting in Silence<br>Carey Landry',
 			'Come, Emmanuel<br>Tony Alonso, Gabe Huck<br>Francis Belciña',
 			'A  Voice Cries Out<br>M. Joncas, Sunday 7pm Choir',
-			'Creator of the Stars of Night<br>St. John\'s Episcopal Church, Boulder, CO'
+			'Creator of the Stars of Night<br>St. John\'s Episcopal Church, Boulder, CO',
+			'Somewhere (West Side Story)<br>Rodrick Dixon - MindTheGapFilms'
 		]
 	},
 
