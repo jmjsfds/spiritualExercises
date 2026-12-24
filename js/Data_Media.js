@@ -878,7 +878,8 @@ var VideoData = {
 			{'videoId': 'l6q7shFb8zs','startSeconds': 24, 'endSeconds': 259}, 
 			{'videoId':'DsVnvN3EVxY','endSeconds':193},
 			{'videoId':'9ysQZtKhaDE','startSeconds': 15, 'endSeconds': 114},
-			{'videoId':'uvdXdUtI6Rg','startSeconds': 04, 'endSeconds': 225}
+			{'videoId':'uvdXdUtI6Rg','startSeconds': 04, 'endSeconds': 225},
+			{'videoId':'dkrW3nRPGo4','endSeconds': 225}
 		],
 
 		names: [
@@ -929,7 +930,8 @@ var VideoData = {
 			'Amazing Grace<br>Ayako Ishikawa', 
 			'What Wondrous Love Is This<br>St. Olaf Choir',  
 			'Praise To The Lord<br>St. Olaf Choir',
-			'Can\'t Help Falling in Love<br>Philharmonic Version By Orchestrax<br>Elvis Presley'
+			'Can\'t Help Falling in Love<br>Philharmonic Version By Orchestrax<br>Elvis Presley',
+			'Panis angelicus<br>Sissel and The Tabernacle Choir'
 		]
 	},
 
@@ -1026,7 +1028,8 @@ var VideoData = {
 			'SyXafdQogEo',
 			's9EPJBup-YU',
 			'vg0ASfs523k',
-			'VY_NW6Arxzk'
+			'VY_NW6Arxzk',
+			'Dcjvyug9eRs'
 		],
 
 		names: [
@@ -1066,7 +1069,8 @@ var VideoData = {
 			'Magnificat, Douay, Latin, English<br>sung by the Daughters of Mary',
 			'Go Tell It on the Mountain<br>First-Plymouth Church<br>Lincoln Nebraska-Videos',  /* OK */
 			'O Come, O Come, Emmanuel<br>Joslin - Christmas Symphony Orchestra',
-			'Silent Night<br>Sissel'
+			'Silent Night<br>Sissel',
+			'What Child is This<br>Sissel, TLChrist'
 		]
 	},
 
