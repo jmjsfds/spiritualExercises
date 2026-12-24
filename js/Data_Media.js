@@ -994,7 +994,7 @@ var VideoData = {
 		ids: [
 			/*'CO99NN55f8g', Not Available */
 			'ReJAU2mXm8w',
-			'XUgfL-2r6W8',
+			{'videoId':'XUgfL-2r6W8', 'endSeconds': 225},
 			'vx-ffIBm_CU',
 			'mikjcrApXkw',
 			'PrLoWt2tfqg',
