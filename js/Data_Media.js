@@ -994,6 +994,7 @@ var VideoData = {
 		ids: [
 			/*'CO99NN55f8g', Not Available */
 			'ReJAU2mXm8w',
+			'XUgfL-2r6W8',
 			'vx-ffIBm_CU',
 			'mikjcrApXkw',
 			'PrLoWt2tfqg',
@@ -1036,6 +1037,7 @@ var VideoData = {
 		names: [
 			/*'What Child Is This Meditation<br>Catholic Hymns and Chants<br>https://thefullnessoftruthapostolate.wordpress.com/', Not available    */ 
 			'O Holy Night<br>Pentatonix<br>(Official Video)',
+			'O Helga Natt (O Holy Night)<br>Sissel Kyrkjebø',
 			'What Child Is This<br>Clamavi De Profundis',
 			'O Holy Night<br>Joslin - Christmas',
 			'Angels From The Realms Of Glory<br>The Piano Guys',
