@@ -1029,7 +1029,8 @@ var VideoData = {
 			's9EPJBup-YU',
 			'vg0ASfs523k',
 			'VY_NW6Arxzk',
-			{'videoId': 'Dcjvyug9eRs','startSeconds': 5, 'endSeconds': 345}
+			{'videoId': 'Dcjvyug9eRs','startSeconds': 5, 'endSeconds': 345},
+			'UOGJ3aVf2l0'
 		],
 
 		names: [
@@ -1070,7 +1071,8 @@ var VideoData = {
 			'Go Tell It on the Mountain<br>First-Plymouth Church<br>Lincoln Nebraska-Videos',  /* OK */
 			'O Come, O Come, Emmanuel<br>Joslin - Christmas Symphony Orchestra',
 			'Silent Night<br>Sissel',
-			'What Child is This<br>Sissel, TLChrist'
+			'What Child is This<br>Sissel, TLChrist',
+			'A Christmas Hallelujah<br>Cassandra Star & Callahan'
 		]
 	},
 
