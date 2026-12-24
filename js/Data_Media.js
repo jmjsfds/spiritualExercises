@@ -1025,7 +1025,8 @@ var VideoData = {
 			'u90wTaoDjhI',  /* OK */
 			'SyXafdQogEo',
 			's9EPJBup-YU',
-			'vg0ASfs523k'
+			'vg0ASfs523k',
+			'uK3_Kr2nLtA'
 		],
 
 		names: [
@@ -1064,7 +1065,8 @@ var VideoData = {
 			'Silent Nigt<br>St. Olaf Choir',  /* OK */ 
 			'Magnificat, Douay, Latin, English<br>sung by the Daughters of Mary',
 			'Go Tell It on the Mountain<br>First-Plymouth Church<br>Lincoln Nebraska-Videos',  /* OK */
-			'O Come, O Come, Emmanuel<br>Joslin - Christmas Symphony Orchestra'
+			'O Come, O Come, Emmanuel<br>Joslin - Christmas Symphony Orchestra',
+			'Silent Night<br>Sissel'
 		]
 	},
 
